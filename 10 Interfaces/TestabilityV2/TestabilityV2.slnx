@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Testability.UnitTestsV2/Testability.UnitTestsV2.csproj" />
+  <Project Path="TestabilityV2.csproj" />
+</Solution>
